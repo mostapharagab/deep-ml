@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:37:41.942Z",
+  "generated_at": "2026-12-09T18:43:44.066Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -143,6 +143,19 @@
       "last_pushed_at": "2026-12-09T18:37:41.029Z",
       "language": "python",
       "lines": 19
+    },
+    "intuition:miles-vs-millimetres": {
+      "kind": "intuition",
+      "id": "miles-vs-millimetres",
+      "title": "Miles vs millimetres",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/miles-vs-millimetres",
+      "path": "intuition/miles-vs-millimetres-miles-vs-millimetres",
+      "first_solved_at": "2026-12-09T18:43:43.326Z",
+      "last_pushed_at": "2026-12-09T18:43:43.326Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
